@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design Your Own Set | Nailed It</title>
+  <meta name="description" content="Design your own press-on nail set: choose a shape, paint every nail and add charms.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/customize.css">
+</head>
+<body data-page="customize" data-nav="solid">
+
+  <div class="studio-banner">
+    <div class="container banner-row">
+      <div>
+        <p class="eyebrow">The nail studio</p>
+        <h1>Design <em>your set</em></h1>
+        <p class="hint" id="hint" aria-live="polite">Pick a shade, then tap a nail to paint it.</p>
+      </div>
+      <div class="price-box">
+        <div class="price-tag"><span>Your set</span><strong id="price">$24</strong></div>
+        <button class="btn btn-primary" id="boxBtn">Box my set</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container studio">
+    <div class="shape-row">
+      <div class="chips" id="shapes" role="radiogroup" aria-label="Nail shape"></div>
+      <div class="chips small" id="lengths" role="radiogroup" aria-label="Nail length"></div>
+    </div>
+
+    <div class="studio-grid">
+      <!-- polish shelf -->
+      <aside class="panel shelf" id="panelColors">
+        <h2 class="panel-title">Shades</h2>
+        <div id="shelf"></div>
+      </aside>
+
+      <!-- tray -->
+      <section class="workbench">
+        <div class="tray" id="tray">
+          <div class="hand-label">Left hand</div>
+          <div class="nail-row" id="rowL"></div>
+          <div class="hand-label">Right hand</div>
+          <div class="nail-row" id="rowR"></div>
+        </div>
+
+        <div class="toolbar-studio">
+          <div class="tools" id="tools" role="toolbar" aria-label="Tools"></div>
+          <div class="brush-sizes" id="brushSizes" aria-label="Brush size"></div>
+        </div>
+        <div class="toolbar-studio second">
+          <div class="finishes">
+            <span class="mini-label">Finish</span>
+            <div class="chips small" id="finishes"></div>
+          </div>
+          <label class="apply-all"><input type="checkbox" id="applyAll" checked> <span>Apply colour &amp; finish to all 10</span></label>
+        </div>
+        <div class="toolbar-studio actions">
+          <button class="btn btn-line btn-sm" id="undo">Undo</button>
+          <button class="btn btn-line btn-sm" id="clearNail">Clear nail</button>
+          <button class="btn btn-line btn-sm" id="reset">Start over</button>
+          <button class="btn btn-line btn-sm" id="save">Save image</button>
+          <button class="btn btn-line btn-sm" id="share">Share</button>
+          <button class="btn btn-line btn-sm" id="sound" aria-pressed="true">Sound on</button>
+        </div>
+      </section>
+
+      <!-- charms -->
+      <aside class="panel charms" id="panelCharms">
+        <h2 class="panel-title">Charms</h2>
+        <p class="muted small-note">Pick a charm, then place it with the tweezers. Use the eraser to remove one.</p>
+        <div class="charm-grid" id="charms"></div>
+      </aside>
+    </div>
+
+    <!-- mobile panel switcher -->
+    <div class="mobile-tabs" role="tablist">
+      <button class="active" data-tab="panelColors" role="tab">Shades</button>
+      <button data-tab="panelCharms" role="tab">Charms</button>
+    </div>
+
+    <section class="breakdown" aria-labelledby="bdTitle">
+      <h2 id="bdTitle">Price <em>breakdown</em></h2>
+      <ul id="breakdown"></ul>
+    </section>
+  </main>
+
+  <div id="cursor" aria-hidden="true"></div>
+
+  <!-- box my set -->
+  <div class="modal" id="boxModal" role="dialog" aria-modal="true" aria-labelledby="boxTitle">
+    <div class="backdrop" data-close></div>
+    <div class="panel box-panel">
+      <button class="close" data-close>Close</button>
+      <div class="gift">
+        <div class="gift-lid"><span class="lid-logo">Nailed It</span></div>
+        <div class="gift-base"><img id="boxImg" alt="Your custom nail design"></div>
+      </div>
+      <h2 id="boxTitle">Boxed and <em>ready.</em></h2>
+      <p class="muted">Book it now and we'll paint it by hand, exactly as designed.</p>
+      <div class="box-price" id="boxPrice"></div>
+      <div class="qv-actions center-row">
+        <button class="btn btn-line" data-close>Keep designing</button>
+        <button class="btn btn-primary" id="toBooking">Book this design</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/nails.js"></script>
+  <script src="js/customize.js"></script>
+</body>
+</html>

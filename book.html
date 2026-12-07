@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book Your Set | Nailed It</title>
+  <meta name="description" content="Book your press-on nail set by WhatsApp, email or online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/book.css">
+</head>
+<body data-page="book" data-nav="solid">
+
+  <main class="container book">
+    <div class="book-head reveal">
+      <p class="eyebrow">Booking</p>
+      <h1>Book your <em>set</em></h1>
+      <p class="muted">Tell us where to send your nails. We hand-make every set and ship in 5–7 days.</p>
+    </div>
+
+    <!-- shown when nothing is in the order yet -->
+    <section class="pick" id="pick" hidden>
+      <h2>Which set would you like?</h2>
+      <p class="muted">Choose a ready-made set below, or <a href="customize.html" class="text-link">design your own</a>.</p>
+      <div class="pick-grid" id="pickGrid"></div>
+    </section>
+
+    <div class="book-grid" id="bookGrid" hidden>
+      <form class="book-form" id="form" novalidate>
+        <fieldset>
+          <legend><span>1</span> Your details</legend>
+          <div class="two">
+            <div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required><span class="err">Please enter your name.</span></div>
+            <div class="field"><label for="phone">WhatsApp / phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="+1 555 000 0000"><span class="err">Please enter a phone number.</span></div>
+          </div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><span class="err">Please enter a valid email.</span></div>
+        </fieldset>
+
+        <fieldset id="sizing">
+          <legend><span>2</span> Your size</legend>
+          <div class="sizes" id="sizes" role="radiogroup" aria-label="Nail size"></div>
+          <div class="field custom-sizes" id="customSizes" hidden>
+            <label for="sizeText">Your 10 nail widths in mm (thumb → pinky, left then right)</label>
+            <input id="sizeText" name="sizeText" placeholder="e.g. 16 12 13 11 9 / 16 12 13 11 9">
+            <span class="err">Please enter your nail widths.</span>
+          </div>
+          <details class="guide">
+            <summary>How to measure your nails</summary>
+            <ol>
+              <li>Place clear tape across the widest part of each nail and mark both edges.</li>
+              <li>Stick the tape on a ruler and read the width in millimetres.</li>
+              <li>Between two sizes? Choose the larger one and file the sides for a perfect fit.</li>
+            </ol>
+            <table>
+              <thead><tr><th>Size</th><th>Thumb</th><th>Index</th><th>Middle</th><th>Ring</th><th>Pinky</th></tr></thead>
+              <tbody>
+                <tr><td>XS</td><td>14</td><td>10</td><td>11</td><td>10</td><td>7</td></tr>
+                <tr><td>S</td><td>15</td><td>11</td><td>12</td><td>10</td><td>8</td></tr>
+                <tr><td>M</td><td>16</td><td>12</td><td>13</td><td>11</td><td>9</td></tr>
+                <tr><td>L</td><td>18</td><td>13</td><td>14</td><td>12</td><td>10</td></tr>
+              </tbody>
+            </table>
+            <p class="muted small">Widths in mm. Not sure? Choose “Send me a sizing kit” and we'll mail one with your order.</p>
+          </details>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>3</span> Delivery</legend>
+          <div class="field"><label for="address">Street address</label><input id="address" name="address" autocomplete="street-address" required><span class="err">Please enter your address.</span></div>
+          <div class="three">
+            <div class="field"><label for="city">City</label><input id="city" name="city" autocomplete="address-level2" required><span class="err">Required.</span></div>
+            <div class="field"><label for="zip">Postcode</label><input id="zip" name="zip" autocomplete="postal-code" required><span class="err">Required.</span></div>
+            <div class="field"><label for="country">Country</label><input id="country" name="country" autocomplete="country-name" required><span class="err">Required.</span></div>
+          </div>
+          <div class="ship" id="shipping"></div>
+          <div class="field"><label for="notes">Notes for your nail artist (optional)</label><textarea id="notes" name="notes" rows="3" placeholder="Special occasion, delivery date, little changes…"></textarea></div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>4</span> How should we confirm?</legend>
+          <div class="send-opts" id="sendOpts">
+            <label class="send"><input type="radio" name="send" value="whatsapp" checked><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.2z"/><path d="M9 10.5c.5 2 2 3.6 4.5 4.5l1.2-1.2 2 .8"/></svg></span><b>WhatsApp</b><small>Opens a chat with your order filled in</small></label>
+            <label class="send"><input type="radio" name="send" value="email"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></svg></span><b>Email</b><small>Opens your email with your order filled in</small></label>
+            <label class="send"><input type="radio" name="send" value="website"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="4" width="18" height="13" rx="1"/><path d="M8 21h8M12 17v4"/></svg></span><b>On the website</b><small>We'll contact you to confirm and arrange payment</small></label>
+          </div>
+          <p class="muted small">No payment is taken now. We confirm every order personally before we start making it.</p>
+        </fieldset>
+
+        <button class="btn btn-primary submit" type="submit" id="submit">Place my booking</button>
+      </form>
+
+      <aside class="summary" aria-label="Order summary">
+        <div class="sum-card">
+          <div class="sum-img"><img id="sumImg" alt=""></div>
+          <div class="sum-body">
+            <p class="eyebrow" id="sumType"></p>
+            <h2 id="sumName"></h2>
+            <p class="muted" id="sumSpec"></p>
+            <ul class="lines" id="sumLines"></ul>
+            <div class="sum-total"><span>Total</span><strong id="sumTotal"></strong></div>
+            <div class="sum-actions">
+              <a href="shop.html" class="text-link">Change set</a>
+              <a id="editDesign" href="customize.html" class="text-link" hidden>Edit design</a>
+            </div>
+          </div>
+        </div>
+        <div class="assure">
+          <div>Painted by hand, to order</div>
+          <div>Glue, tabs, file and cuticle stick included</div>
+          <div>Free delivery over $50</div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/book.js"></script>
+</body>
+</html>

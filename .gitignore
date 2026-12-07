@@ -1,0 +1,9 @@
+# raw source files (the site uses the compressed copies in assets/media, assets/frames, assets/sets)
+assets/video/
+assets/sets-original/
+# private planning notes
+plan/
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store

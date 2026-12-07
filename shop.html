@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop Nail Sets | Nailed It</title>
+  <meta name="description" content="Shop hand-finished luxury press-on nail sets.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body data-page="shop">
+
+  <header class="page-hero">
+    <div class="inner">
+      <p class="eyebrow">Shop</p>
+      <h1>The <em>sets</em></h1>
+      <p class="lead">Ten nails painted to order in your size, with glue, adhesive tabs, a file and a cuticle stick in every box.</p>
+    </div>
+    <div class="media"><video src="assets/media/shop.mp4" poster="assets/media/shop.jpg" autoplay muted loop playsinline></video></div>
+  </header>
+
+  <main class="container shop">
+    <div class="toolbar reveal">
+      <div class="filter-group">
+        <span class="label">Collection</span>
+        <div class="chips" id="fCollection"></div>
+      </div>
+      <div class="filter-group">
+        <span class="label">Shape</span>
+        <div class="chips" id="fShape"></div>
+      </div>
+      <div class="filter-group sort">
+        <label class="label" for="sort">Sort</label>
+        <select id="sort">
+          <option value="featured">Featured</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+        </select>
+      </div>
+    </div>
+    <p class="count muted" id="count"></p>
+    <div class="grid" id="grid"></div>
+
+    <div class="custom-cta reveal">
+      <div>
+        <p class="eyebrow">Nothing quite right?</p>
+        <h2>Paint your own <em>from scratch.</em></h2>
+      </div>
+      <a href="customize.html" class="btn btn-primary">Open the nail studio</a>
+    </div>
+  </main>
+
+  <!-- quick view -->
+  <div class="modal" id="quick" role="dialog" aria-modal="true" aria-labelledby="qvName">
+    <div class="backdrop" data-close></div>
+    <div class="panel">
+      <button class="close" data-close>Close</button>
+      <div class="qv">
+        <div class="qv-img"><img id="qvImg" alt=""></div>
+        <div class="qv-info">
+          <p class="eyebrow" id="qvCollection"></p>
+          <h2 id="qvName"></h2>
+          <div class="qv-price" id="qvPrice"></div>
+          <p class="muted" id="qvDesc"></p>
+          <dl class="specs">
+            <div><dt>Shape</dt><dd id="qvShape"></dd></div>
+            <div><dt>Length</dt><dd id="qvLength"></dd></div>
+            <div><dt>Pieces</dt><dd>10 nails + kit</dd></div>
+            <div><dt>Made in</dt><dd>5–7 days</dd></div>
+          </dl>
+          <div class="field">
+            <label for="qvSize">Size</label>
+            <select id="qvSize">
+              <option value="XS">XS</option><option value="S">S</option><option value="M" selected>M</option><option value="L">L</option><option value="Custom">Custom (enter at booking)</option>
+            </select>
+          </div>
+          <div class="qv-actions">
+            <button class="btn btn-primary" id="qvBook">Book this set</button>
+            <button class="btn btn-line" id="qvCustom">Customize this set</button>
+          </div>
+          <a href="book.html#sizing" class="size-link text-link">Not sure of your size? Read the size guide</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

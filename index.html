@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nailed It: Hand-Painted Press-On Nails</title>
+  <meta name="description" content="Press-on nails painted by hand in small batches. Shop ready-made sets or design your own.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/frames/hero/f_001.webp">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body data-page="home">
+
+  <!-- scroll-played hero -->
+  <section class="hero-scroll" id="hero">
+    <div class="hero-sticky">
+      <canvas id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-veil"></div>
+
+      <div class="hero-copy stage" data-in="0" data-out=".27">
+        <p class="eyebrow">Press-on nails, painted by hand</p>
+        <h1>Painted by hand.<br><em>Pressed on in ten.</em></h1>
+        <p class="lead">Salon-finish sets in strawberry, crimson and every shade between. Sized to you, made to wear again.</p>
+        <div class="hero-actions">
+          <a href="shop.html" class="btn btn-primary">Shop the sets</a>
+          <a href="customize.html" class="btn btn-line">Design your own</a>
+        </div>
+      </div>
+
+      <div class="hero-copy stage" data-in=".35" data-out=".64">
+        <p class="eyebrow">The finish</p>
+        <h2>Two weeks<br>of <em>gloss.</em></h2>
+        <p class="lead">Every set is shaped, painted and sealed in our studio with a gel finish that holds up to real life, then lifts off clean.</p>
+      </div>
+
+      <div class="hero-copy stage" data-in=".72" data-out="1.1">
+        <p class="eyebrow">The studio</p>
+        <h2>Or design<br><em>your own.</em></h2>
+        <p class="lead">Choose the shape, paint each nail, add a pearl or a bow. We make exactly what you draw.</p>
+        <div class="hero-actions"><a href="customize.html" class="btn btn-primary">Start designing</a></div>
+      </div>
+
+      <div class="hero-foot" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="hero-progress"><i></i></div>
+        <span id="heroCount">01 / 03</span>
+      </div>
+      <div class="hero-loader" aria-hidden="true"><span></span></div>
+    </div>
+  </section>
+
+  <!-- facts -->
+  <section class="facts">
+    <div class="container facts-grid">
+      <div class="fact reveal"><strong>10<small>min</small></strong><p>From box to finished hands. Glue and adhesive tabs are both included.</p></div>
+      <div class="fact reveal" data-delay="1"><strong>3<small>wears</small></strong><p>Lift off gently, keep them in the tray, wear them again.</p></div>
+      <div class="fact reveal" data-delay="2"><strong>XS<small>to L</small></strong><p>Or send us your own widths and we'll size every nail to you.</p></div>
+    </div>
+  </section>
+
+  <!-- orbital gallery -->
+  <section class="section orbit-sec">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>The <em>gallery</em></h2>
+        <p>All nine sets, painted to order. Drag to turn the ring and tap any set for its details. <a class="text-link" id="igLink" target="_blank" rel="noopener">Follow on Instagram</a></p>
+      </div>
+    </div>
+    <div class="orbit" id="orbit" aria-roledescription="carousel" aria-label="Nail set gallery">
+      <div class="orbit-stage"><div class="orbit-ring" id="orbitRing"></div></div>
+      <div class="orbit-floor" aria-hidden="true"></div>
+    </div>
+    <div class="container orbit-bar">
+      <button class="orbit-btn" id="orbitPrev" aria-label="Previous set">Prev</button>
+      <div class="orbit-cap" aria-live="polite">
+        <span id="orbitNum">01 / 09</span>
+        <h3 id="orbitName"></h3>
+        <p id="orbitMeta"></p>
+      </div>
+      <button class="orbit-btn" id="orbitNext" aria-label="Next set">Next</button>
+    </div>
+  </section>
+
+  <!-- studio -->
+  <section class="section studio-feature" id="studio">
+    <div class="container split">
+      <div class="split-media reveal">
+        <video src="assets/media/pour.mp4" poster="assets/media/pour.jpg" autoplay muted loop playsinline></video>
+        <span class="caption">Hand-mixed lacquer, 30 shades</span>
+      </div>
+      <div class="split-copy">
+        <p class="eyebrow reveal">The nail studio</p>
+        <h2 class="reveal" data-delay="1">Your set,<br><em>your rules.</em></h2>
+        <p class="lead muted reveal" data-delay="2">Paint each of the ten nails on your screen the way a nail artist would. When it's right, box it, and we'll make it by hand.</p>
+        <dl class="spec-list reveal" data-delay="2">
+          <div><dt>Shapes</dt><dd>Almond, oval, round, square, coffin, stiletto</dd></div>
+          <div><dt>Shades</dt><dd>30 lacquers, from milk to crimson</dd></div>
+          <div><dt>Finishes</dt><dd>Gloss, matte, chrome, cat-eye, glitter, pearl</dd></div>
+          <div><dt>Details</dt><dd>French tips, ombré, brushwork, pearls, bows, cherries</dd></div>
+        </dl>
+        <a href="customize.html" class="btn btn-primary reveal" data-delay="3">Open the studio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- how it works -->
+  <section class="band">
+    <video src="assets/media/charms.mp4" poster="assets/media/charms.jpg" autoplay muted loop playsinline></video>
+    <div class="band-panel reveal">
+      <p class="eyebrow">How it works</p>
+      <h2>Ten minutes,<br>start to finish.</h2>
+      <ol class="steps">
+        <li><span>01</span><div><h3>Choose</h3><p>A finished set, or a blank one in the studio.</p></div></li>
+        <li><span>02</span><div><h3>Size</h3><p>Pick XS to L, or send us your widths.</p></div></li>
+        <li><span>03</span><div><h3>Book</h3><p>Confirm by WhatsApp, email or here. Made and shipped in 5–7 days.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- reviews -->
+  <section class="section reviews-wrap">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>From the <em>people</em> wearing them</h2>
+      </div>
+      <div class="reviews" id="reviews"></div>
+    </div>
+  </section>
+
+  <!-- final CTA -->
+  <section class="final">
+    <div class="final-media">
+      <video src="assets/media/box.mp4" poster="assets/media/box.jpg" autoplay muted loop playsinline></video>
+    </div>
+    <div class="final-copy">
+      <p class="eyebrow">Delivery</p>
+      <h2>Boxed by hand,<br><em>sent to your door.</em></h2>
+      <p class="lead">Every set arrives in a keepsake box with glue, adhesive tabs, a file and a cuticle stick. Free delivery over $50.</p>
+      <div class="hero-actions"><a href="shop.html" class="btn btn-ink">Shop sets</a><a href="customize.html" class="btn btn-line light">Design your own</a></div>
+    </div>
+  </section>
+
+  <!-- quick view -->
+  <div class="modal" id="quick" role="dialog" aria-modal="true" aria-labelledby="qvName">
+    <div class="backdrop" data-close></div>
+    <div class="panel">
+      <button class="close" data-close>Close</button>
+      <div class="qv">
+        <div class="qv-img"><img id="qvImg" alt=""></div>
+        <div class="qv-info">
+          <p class="eyebrow" id="qvCollection"></p>
+          <h2 id="qvName"></h2>
+          <div class="qv-price" id="qvPrice"></div>
+          <p class="muted" id="qvDesc"></p>
+          <dl class="specs">
+            <div><dt>Shape</dt><dd id="qvShape"></dd></div>
+            <div><dt>Length</dt><dd id="qvLength"></dd></div>
+            <div><dt>Pieces</dt><dd>10 nails + kit</dd></div>
+            <div><dt>Made in</dt><dd>5–7 days</dd></div>
+          </dl>
+          <div class="field">
+            <label for="qvSize">Size</label>
+            <select id="qvSize">
+              <option value="XS">XS</option><option value="S">S</option><option value="M" selected>M</option><option value="L">L</option><option value="Custom">Custom (enter at booking)</option>
+            </select>
+          </div>
+          <div class="qv-actions">
+            <button class="btn btn-primary" id="qvBook">Book this set</button>
+            <button class="btn btn-line" id="qvCustom">Customize this set</button>
+          </div>
+          <a href="book.html#sizing" class="size-link text-link">Not sure of your size? Read the size guide</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
