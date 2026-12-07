@@ -122,7 +122,7 @@
       }
       qs('#shareBtn').onclick = async () => {
         const text = `I just booked my ${rec.item.name} from ${BRAND.name}.`;
-        if (navigator.share) { try { await navigator.share({ title: BRAND.name, text, url: location.origin + '/index.html' }); } catch { } }
+        if (navigator.share) { try { await navigator.share({ title: BRAND.name, text, url: new URL('index.html', location.href).href }); } catch { } }
         else { try { await navigator.clipboard.writeText(text); toast('Copied, now paste it anywhere'); } catch { toast(text); } }
       };
       initReveal();
